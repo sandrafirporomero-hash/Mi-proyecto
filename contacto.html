@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Contacto</title>
+   <link rel="stylesheet" href="stylescontacto.css">
+</head>
+<body>
+
+    <section class="contenedor">
+        <h2>✉ Contacto</h2>
+
+        <p>¡Suscribite y recibí un <strong>10% OFF</strong> en tu primera compra!</p>
+
+        <form action="#" method="post">
+
+            <!-- Nombre -->
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre"
+                   placeholder="Ingresá tu nombre" required>
+
+            <!-- Email -->
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="ejemplo@gmail.com" required>
+
+            <!-- Teléfono -->
+            <label for="telefono">Teléfono:</label>
+            <input type="tel" id="telefono" name="telefono"
+                   placeholder="Ej: 1123456789"
+                   required>
+
+            <!-- Menú desplegable -->
+            <label for="motivo">Motivo de contacto:</label>
+            <select id="motivo" name="motivo" required>
+                <option value="">Seleccioná una opción</option>
+                <option value="consulta">Consultar stock</option>
+                <option value="reclamo">Pedir devolución</option>
+                <option value="sugerencia">Seguir el estado de tu envío</option>
+                <option value="otro">Otro</option>
+            </select>
+
+            <!-- Selección única -->
+            <label>¿Cómo preferís que te contactemos?</label>
+
+            <div class="opciones">
+                <label>
+                    <input type="radio" name="contacto"
+                           value="email" required>
+                    Email
+                </label>
+
+                <label>
+                    <input type="radio" name="contacto"
+                           value="telefono">
+                    Teléfono
+                </label>
+            </div>
+
+            <!-- Comentarios -->
+            <label for="comentarios">Comentarios:</label>
+            <textarea id="comentarios" name="comentarios"
+                      rows="5"
+                      placeholder="Escribí tu mensaje aquí..."
+                      required></textarea>
+
+            <!-- Checkbox -->
+            <div class="opciones">
+                <label>
+                    <input type="checkbox" name="acepto"
+                           value="si" required>
+                    Acepto los términos y condiciones.
+                </label>
+            </div>
+
+            <!-- Botones -->
+            <div class="botones">
+                <button type="submit" class="enviar">
+                    Enviar
+                </button>
+
+                <button type="reset" class="limpiar">
+                    Limpiar
+                </button>
+            </div>
+
+        </form>
+    </section>
+
+</body>
+</html>
