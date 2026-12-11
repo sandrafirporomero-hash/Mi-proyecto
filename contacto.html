@@ -4,20 +4,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Formulario de Contacto</title>
-   <link rel="stylesheet" href="stylescontacto.css">
-   
+    <title>KAWANDA -Formulario de Contacto</title>
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="css/stylescontacto.css">
+    <title>Barra de búsqueda</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
 </head>
 <body>
-    <section class="contenedor">
+    <header>
+         <div class="titulo">
+            <h1>KAWANDA</h1>
+        </div>
+         <form class="buscador" action="/buscar" method="get" role="search">
+    <input type="search" name="q" placeholder="Buscar..."aria-label="Buscar en el sitio" required
+    >
+    <button type="submit">Nuestros productos</button>
+    </form>
+         <div class="botonera">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+    </header>
+        <section class="contenedor">
         <h2>Contacto ✉</h2>
 
         <p>¡Suscribite y recibí un <strong>10% OFF</strong> en tu primera compra!</p>
-
-        
 </a>
-
-
         <form action="#" method="post">
 
             <!-- Nombre -->

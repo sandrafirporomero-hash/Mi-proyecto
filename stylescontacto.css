@@ -1,44 +1,232 @@
-  * {
-    margin: 50;
-    padding: 60;
+/* =========================
+   KAWANDA - Estilos generales
+    ========================= */
+
+:root {
+    --azul: #75c9f0;
+    --azul-oscuro: #183b70;
+    --rosa: #f075b2;
+    --verde: #75fd92;
+    --naranja: #ff8a00;
+    --blanco: #ffffff;
+    --texto: #243247;
+    --fondo: #fffaf7;
+}
+
+* {
     box-sizing: border-box;
 }
 
-        body {
-            h1 {margin-bottom: 0.5rem;}
+html {
+    scroll-behavior: smooth;
+}
 
-            font-family: "Segoe UI", Tahoma, sans-serif;
-            background-color: #75c9f0;
-            margin: 30;
-            padding: 30px;
-            background-color: #75c9f0;
-    
-        }
+body {
+    margin: 0;
+    color: var(--texto);
+    background: var(--fondo);
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
 
-        .contenedor {
-            max-width: 550px;
+/* Encabezado fijo al desplazarse */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(255, 250, 247, 0.96);
+    box-shadow: 0 4px 18px rgba(24, 59, 112, 0.12);
+}
+
+/* Título / nombre de la tienda */
+.titulo {
+    padding: 12px 20px;
+    text-align: center;
+    border: 2px solid var(--rosa);
+    border-bottom: 0;
+    background: var(--azul);
+    box-shadow: 0 5px 22px rgba(117, 253, 146, 0.35);
+}
+
+.titulo h1 {
+    margin: 0;
+    color: #f075b2;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+}
+
+/* Barra de navegación */
+.botonera {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 18px;
+    border: 1px solid var(--rosa);
+    background: rgba(117, 253, 146, 0.35);
+    box-shadow: 0 5px 22px rgba(117, 253, 146, 0.35);
+}
+
+/* Enlaces del menú */
+.botonera a {
+    display: inline-block;
+    margin: 0;
+    padding: 10px 18px;
+    border: 2px solid var(--rosa);
+    border-radius: 12px;
+    background: var(--blanco);
+    color: var(--rosa);
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    box-shadow: 0 3px 10px rgba(24, 59, 112, 0.12);
+    transition: background-color 0.25s ease, color 0.25s ease,
+                transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.botonera a:hover,
+.botonera a:focus-visible {
+    color: var(--rosa);
+    background: var(--azul-oscuro);
+    border-color: var(--azul-oscuro);
+    box-shadow: 0 6px 16px rgba(24, 59, 112, 0.25);
+    transform: translateY(-2px);
+    outline: none;
+}
+/* Barra de búsqueda */
+.buscador {
+  display: flex;
+  max-width: 420px;
+  margin: 2rem auto;
+  border: 1px solid var(--rosa);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--azul);
+}
+
+.buscador input {
+  flex: 1;
+  border: 1px solid var(--rosa);
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+.buscador button {
+   display: inline-block;
+    padding: 13px 24px;
+    border: 3px solid #f075b2;
+    border-radius: 15px;
+    background-color: #75c9f0;
+    color: #183b70;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 4px 4px 12px rgba(117, 253, 146, 0.5);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.buscador button:hover {
+   background-color: #f075b2;
+   border-color: #75c9f0;
+   color: white;
+   transform: scale(1.05);
+}
+.site-header {
+  background-color: #0f172a;
+  padding: 0.75rem 1.5rem;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Estilos de los botones */
+.nav-botones {
+  display: flex;
+  list-style: none;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-botones a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: #1e293b;
+  color: #f8fafc;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-botones a:hover {
+  color:#f075b2; 
+  background-color: #334155;
+}
+
+/* Estilos del buscador */
+.buscador {
+  display: flex;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.buscador input {
+  border: none;
+  padding: 0.5rem 0.9rem;
+  outline: none;
+}
+
+.buscador button {
+  border: none;
+  padding: 0.5rem 1rem;
+  background-color: #75c9f0;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+
+/* Contenido Formulario */
+.contenedor {
+            max-width: 600px;
             margin: auto;
-            background-color: white;
-            padding: 30px;
+            background-color: var(--azul);
+            padding: 20px;
             border-radius: 12px;
             box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            font-family: "bricolage grotesque", sans-serif;
         }
 
         h2 {
             text-align: center;
-            color: #333;
+            color: var(--rosa);
+            font-family: "bricolage grotesque", sans-serif
         }
 
         label {
             display: block;
-            margin-top: 15px;
-            margin-bottom: 5px;
+            margin-top: 25px;
+            margin-bottom: 10px;
             font-weight: bold;
         }
 
         input, select, textarea {
             width: 100%;
-            padding: 10px;
+            padding: 15px;
             border: 1px solid #ccc;
             border-radius: 6px;
             box-sizing: border-box;
@@ -78,6 +266,7 @@
             border-radius: 6px;
             cursor: pointer;
             font-weight: bold;
+            color:#75c9f0;
         }
 
 
@@ -89,3 +278,116 @@
         button:hover {
             opacity: 0.8;
         }
+body {
+    font-family: 'Bricolage Grotesque', sans-serif;
+}
+
+/* Sección de contacto */
+
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&display=swap');
+
+body {
+    font-family: 'Bricolage Grotesque', sans-serif;
+    margin: 0;
+    background-color: #f8f3ef;
+}
+
+/* SECCIÓN CONTACTO */
+#contacto {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}
+
+/* CAJA DEL FORMULARIO */
+.contacto {
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #eaded8;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    box-sizing: border-box;
+}
+
+/* TÍTULO */
+#contacto h2 {
+    font-size: 32px;
+    color: #493b35;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* DESCRIPCIÓN */
+#contacto p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* LABELS */
+.contacto label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #493b35;
+}
+
+/* INPUTS Y TEXTAREA */
+.contacto input,
+.contacto textarea,
+.contacto select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 9px;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* EFECTO FOCUS */
+.contacto input:focus,
+.contacto textarea:focus,
+.contacto select:focus {
+    outline: none;
+    border-color: #d68b9c;
+    box-shadow: 0 0 5px rgba(214,139,156,0.3);
+}
+
+/* BOTÓN */
+.contacto button {
+    width: 100%;
+    padding: 14px;
+    background-color: #d68b9c;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: 'Bricolage Grotesque', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contacto button:hover {
+    background-color: #b96c80;
+    transform: scale(1.02);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .contacto {
+        padding: 25px;
+    }
+
+    #contacto h2 {
+        font-size: 26px;
+    }
+}

@@ -4,40 +4,85 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kawanda</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Barra de búsqueda</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+
 </head>
 <body>
     <header>
-        <h1> Kawanda, la tienda online #1 para tu mascota </h1>
-        <nav>
-            <ul>
-                <li> <a href="#home">Inicio</a> </li>
-                <li> <a href="productos.html">Productos</a> </li>
-                <li> <a href="#about">Nosotros</a> </li>
-                <li> <a href="contacto.html">Contactanos</a> </li>
-            </ul>
-        </nav>
+         <div class="titulo">
+            <h1>KAWANDA</h1>
+        </div>
+         <form class="buscador" action="/buscar" method="get" role="search">
+    <input type="search" name="q" placeholder="Buscar..."aria-label="Buscar en el sitio" required
+    >
+    <button type="submit">Nuestros productos</button>
+    </form>
+         <div class="botonera">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="galeria.html">Galería</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
     </header>
     <main>
-        <section id="home" >
-            <h2 class="section-title section-title-home"> Bienvenidos a Kawanda, donde encontrás todo lo que buscas para tus gatos y perros.</h2>
-            <p> Todo el amor que ellos merecen, en un solo lugar.</p>
-            <img src="assets/img/principal.jpg" alt="Perro y gato con productos de cuidado">
+         <main>
+        <div class="cajaDescripcion">
+            <h1 id="descripcion">Bienvenidos a Kawanda, donde encontrás todo lo que buscas para tus gatos y perros.</h1>
+        </div>
+    <div>
+            <a href="galeria.html" class="imgButton">
+                <img src="assets/img/principal.jpg" class="imgPrincipal" alt="Perro y gato con productos de cuidado" size:16x16>
+        
+            </a>
+        </div>
+    </main>
+          
         </section>
+<section id="Fortalezas">
+    <h2 class="section-title">¿Por qué elegirnos?</h2>
 
-        <section id="Fortalezas">
-            <h2 class="section-title">¿Por qué elegirnos?</h2>
-            <ul>
-                <li><strong>Amor por los animales</strong>
-                    Elegimos productos pensando en su bienestar.</li>
-                <li><strong>Envíos a domicilio</strong>
-                    Recibí tus compras cómodamente en casa</li>
-                <li><strong>Medios de pago</strong>
-                    Opciones de pago para facilitar tus compras.</li>
-                <li><strong>Atención personalizada</strong>
-                    Nuestro equipo está disponible para ayudarte.</li>
-            </ul>
-            <img src="assets/img/perro_gato.jpg" alt="Perro y gato jugando">
+    <ul>
+        <li class="fortaleza-item">
+            <img src="assets/icons/amor.svg" alt="" class="fortaleza-icono">
+            <div>
+                <strong>Amor por los animales</strong>
+                Elegimos productos pensando en su bienestar.
+            </div>
+        </li>
+
+        <li class="fortaleza-item">
+            <img src="assets/icons/envios.svg" alt="" class="fortaleza-icono">
+            <div>
+                <strong>Envíos a domicilio</strong>
+                Recibí tus compras cómodamente en casa.
+            </div>
+        </li>
+
+        <li class="fortaleza-item">
+            <img src="../assets/icons/amor.svg" alt="" class="fortaleza-icono">
+            <div>
+                <strong>Medios de pago</strong>
+                Opciones de pago para facilitar tus compras.
+            </div>
+        </li>
+
+        <li class="fortaleza-item">
+            <img src="assets/icons/atencion.svg" alt="" class="fortaleza-icono">
+            <div>
+                <strong>Atención personalizada</strong>
+                Nuestro equipo está disponible para ayudarte.
+            </div>
+        </li>
+    </ul>
+</section>
+
+            <div class="tarjeta">
+                <a href="productos.html" class="boton-compra">Conoce nuestros productos</a>
+            </div>
         </section>
     </main>
     <footer>

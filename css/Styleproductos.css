@@ -3,6 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background-color: #75c9f0;
+    margin: 30px;
+    padding: 30px;
+}
+
+h1 {
+    margin-bottom: 0.5rem;
+}
+
 .caja {
     width: 300px;
     height: 300px;
@@ -10,7 +22,7 @@
     padding: 40px;
     border: 10px solid #17d4c5;
     border-radius: 8px;
-    display: inline-block;   /* para verlas lado a lado, sin Flexbox */
+    display: inline-block;
     vertical-align: top;
     margin: 1rem;
 }

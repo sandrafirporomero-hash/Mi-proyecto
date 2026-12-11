@@ -1,0 +1,46 @@
+.galeria {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  /* Altura máxima del contenedor para forzar el salto a 3 columnas */
+  max-height: 950px;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.galeria-item {
+  /* Ancho para 3 columnas descontando los espacios (gap) */
+  width: calc(33.333% - 0.67rem);
+  margin: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.galeria-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Ajuste para tablets (2 columnas) */
+@media (max-width: 900px) {
+  .galeria {
+    max-height: 1400px;
+  }
+  .galeria-item {
+    width: calc(50% - 0.5rem);
+  }
+}
+
+/* Ajuste para celulares (1 columna) */
+@media (max-width: 600px) {
+  .galeria {
+    max-height: none;
+  }
+  .galeria-item {
+    width: 100%;
+  }
+}
