@@ -1,0 +1,282 @@
+
+/* =========================
+   ESTILOS GENERALES
+   ========================= */
+
+/* Paleta de colores */
+:root {
+    --azul: #75c9f0;
+    --azul-oscuro: #183b70;
+    --rosa: #f075b2;
+    --verde: #75fd92;
+    --blanco: #ffffff;
+    --texto: #243247;
+    --fondo: #fffaf7;
+    --sombra-tarjeta: 0 4px 12px rgba(24, 59, 112, 0.15);
+
+    --font-heading: 'Bricolage Grotesque', sans-serif;
+    --font-body: 'Archivo', sans-serif;
+
+    --max-width: 1100px;
+}
+
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estructura general */
+body {
+    font-family: var(--font-body);
+    background-color: var(--fondo);
+    color: var(--texto);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+}
+
+/* Tipografías generales */
+h1, h2 {
+    font-family: var(--font-heading);
+}
+
+h3 {
+    font-family: var(--font-body);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* =========================
+   HEADER
+   ========================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 12px 25px;
+    border-radius: 10px;
+    background-color: var(--azul);
+    color: var(--azul-oscuro);
+    border: 2px solid var(--rosa);
+    box-shadow: var(--sombra-tarjeta);
+}
+
+/* Logo */
+.marca {
+    flex-shrink: 0;
+}
+
+.marca h1 {
+    color: var(--rosa);
+    font-size: clamp(1.4rem, 3vw, 2.4rem);
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    animation: latido 1.5s infinite ease-in-out;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+}
+
+/* Buscador */
+.buscador {
+    display: flex;
+    width: 100%;
+    max-width: 420px;
+    margin: 0;
+    border: 1px solid var(--rosa);
+    border-radius: 999px;
+    overflow: hidden;
+    background: var(--blanco);
+}
+
+.buscador input {
+    flex: 1;
+    min-width: 0;
+    padding: 0.7rem 1rem;
+    border: none;
+    outline: none;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.buscador button {
+    padding: 10px 20px;
+    border: none;
+    background: var(--azul);
+    color: var(--azul-oscuro);
+    font-family: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.buscador button:hover {
+    background: var(--rosa);
+    color: var(--blanco);
+}
+
+/* Navegación */
+.botonera {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.botonera a {
+    display: inline-block;
+    padding: 12px 8px;
+    border: 2px solid var(--rosa);
+    border-radius: 12px;
+    background: var(--blanco);
+    color: var(--rosa);
+    font-size: 1.05rem;
+    font-weight: 700;
+    font-family: inherit;
+    letter-spacing: 0.03em;
+    box-shadow: var(--sombra-tarjeta);
+    transition: 0.25s ease;
+}
+
+.botonera a:hover,
+.botonera a:focus-visible {
+    color: var(--blanco);
+    background: var(--azul-oscuro);
+    border-color: var(--azul-oscuro);
+    transform: translateY(-2px);
+}
+
+/* Botones generales */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border: none;
+    border-radius: 30px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-primary {
+    background-color: var(--rosa);
+    color: var(--blanco);
+}
+
+.btn-primary:hover {
+    background-color: var(--azul-oscuro);
+    transform: translateY(-2px);
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    width: 100%;
+    margin-top: auto;
+    background-color: var(--azul);
+    color: var(--azul-oscuro);
+    border: 2px solid var(--rosa);
+    box-shadow: var(--sombra-tarjeta);
+    text-align: center;
+    padding: 1.5rem 2rem;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.footer-social img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.footer-social img:hover {
+    transform: scale(1.2);
+}
+
+.footer-derechos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.footer-derechos p {
+    margin: 0;
+}
+
+/* =========================
+   RESPONSIVE GENERAL
+   ========================= */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        padding: 1rem;
+    }
+
+    .buscador {
+        max-width: 100%;
+    }
+
+    .botonera {
+        width: 100%;
+    }
+
+    .botonera a {
+        font-size: 0.9rem;
+    }
+
+    footer {
+        padding: 1.5rem 1rem;
+    }
+}

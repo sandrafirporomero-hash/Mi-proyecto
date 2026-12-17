@@ -1,26 +1,27 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kawanda</title>
-    <title>Barra de búsqueda</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-
-</head>
-<body>
-    <header>
-         <div class="titulo">
-            <h1>KAWANDA</h1>
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kawanda - Inicio</title>
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./assets/fonts/fuentes.css">
+  </head>
+  <body class="pagina-inicio">
+  <header>
+     <!-- Título -->
+    <div class="marca">
+        <h1>KAWANDA</h1>
         </div>
-         <form class="buscador" action="/buscar" method="get" role="search">
+     <!-- Buscador -->
+         <form class="buscador" action="/encontrá lo que buscas" method="get" role="search">
     <input type="search" name="q" placeholder="Buscar..."aria-label="Buscar en el sitio" required
     >
     <button type="submit">Nuestros productos</button>
     </form>
+    <!-- Barra de navegación -->
          <div class="botonera">
             <a href="index.html">Inicio</a>
             <a href="productos.html">Productos</a>
@@ -29,63 +30,89 @@
         </div>
     </header>
     <main>
-         <main>
-        <div class="cajaDescripcion">
-            <h1 id="descripcion">Bienvenidos a Kawanda, donde encontrás todo lo que buscas para tus gatos y perros.</h1>
-        </div>
-    <div>
-            <a href="galeria.html" class="imgButton">
-                <img src="assets/img/principal.jpg" class="imgPrincipal" alt="Perro y gato con productos de cuidado" size:16x16>
-        
-            </a>
-        </div>
+      <!-- Sección hero -->
+       <section class="hero">
+        <h2>Bienvenidos al Pet Shop #1</h2>
+        <a href="./contacto.html" class="btn btn-primary">¡Suscribite y recibí un 10% OFF en tu primera compra!</a>
+    </section>
     </main>
-          
-        </section>
+    </section>
+<!-- Fortalezas -->
 <section id="Fortalezas">
     <h2 class="section-title">¿Por qué elegirnos?</h2>
-
-    <ul>
-        <li class="fortaleza-item">
-            <img src="assets/icons/amor.svg" alt="" class="fortaleza-icono">
-            <div>
-                <strong>Amor por los animales</strong>
-                Elegimos productos pensando en su bienestar.
+        <ul>
+        <li>
+            <img src="assets/img/icons/amor.svg" alt="Calidad">
+             <div><strong>Amor por los animales</strong>
+                <br>Tenemos los mejores productos para tu mascota.
             </div>
         </li>
 
-        <li class="fortaleza-item">
-            <img src="assets/icons/envios.svg" alt="" class="fortaleza-icono">
-            <div>
-                <strong>Envíos a domicilio</strong>
-                Recibí tus compras cómodamente en casa.
+        <li>
+            <img src="assets/img/icons/envios.svg" alt="Envíos">
+            <div><strong>Envíos a domicilio</strong>
+                <br>Recibí tus compras en 24 horas.
             </div>
         </li>
 
-        <li class="fortaleza-item">
-            <img src="../assets/icons/amor.svg" alt="" class="fortaleza-icono">
-            <div>
-                <strong>Medios de pago</strong>
-                Opciones de pago para facilitar tus compras.
+        <li>
+            <img src="assets/img/icons/atencion.svg" alt="Atención">
+            <div><strong>Atención personalizada</strong>
+                <br>Nuestro equipo está disponible para ayudarte.
             </div>
         </li>
 
-        <li class="fortaleza-item">
-            <img src="assets/icons/atencion.svg" alt="" class="fortaleza-icono">
-            <div>
-                <strong>Atención personalizada</strong>
-                Nuestro equipo está disponible para ayudarte.
+         <li>
+            <img src="assets/img/icons/pago.svg" alt="Pagos">
+            <div><strong>Medios de pago</strong>
+                <br>Aceptamos todas las tarjetas y billeteras virtuales.
             </div>
         </li>
     </ul>
 </section>
 
-            <div class="tarjeta">
-                <a href="productos.html" class="boton-compra">Conoce nuestros productos</a>
-            </div>
-        </section>
-    </main>
-    <footer>
-        <p>© 2026 Kawanda. Todos los derechos reservados.</p>   
+<!-- Ubicación -->
+</section>
+ <div class="ubicacion-mapa">
+        <div class="ubicacion">
+        <h3 class="titulo-ubicacion">
+    <img src="assets/img/icons/location.svg" alt="Ubicación">
+    Encontranos</h3>
+            <p>San Martín 451, Ciudad Autónoma de Buenos Aires</p>
+            <p>Código postal: C1004AAI</p>
+            <p>Teléfono: (54-11) 3990-0400</p>
+        </div>
+        <div class="mapa">
+            <iframe
+                src="https://www.google.com/maps?q=San+Martin+451+CABA+Argentina&output=embed"
+                loading="lazy">
+        </iframe>
+    </div>
+</div>
+<footer>
+    <!-- Redes sociales -->
+    <div class="footer-social">
+        <a href="https://wa.me/5491139900400" target="_blank">
+            <img src="assets/img/icons/whatsapp.svg" alt="WhatsApp">
+        </a>
+
+        <a href="https://www.instagram.com" target="_blank">
+            <img src="assets/img/icons/instagram.svg" alt="Instagram">
+        </a>
+
+        <a href="https://www.facebook.com" target="_blank">
+            <img src="assets/img/icons/facebook.svg" alt="Facebook">
+        </a>
+
+        <a href="https://www.tiktok.com" target="_blank">
+            <img src="assets/img/icons/tiktok.svg" alt="TikTok">
+        </a>
+    </div>
+
+    <!-- Derechos de autor -->
+    <div class="footer-derechos">
+        <p>&copy; 2027 Kawanda. Todos los derechos reservados.</p>
+    </div>
+</footer>
 </body>
 </html>

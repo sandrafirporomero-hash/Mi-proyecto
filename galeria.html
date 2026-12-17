@@ -1,24 +1,29 @@
 <!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kawanda - Inicio</title>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galeria</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="galeria.css">
-     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-
-</head>
-
+    <!-- Estilo, tipografías, imágenes e iconos -->
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/galeria.css">
+    <link rel="stylesheet" href="./assets/fonts/fuentes.css">
+    </head>
+  <body>
 <body>
-    <header class="menu">
-        <div class="titulo">
-            <h1>KAWANDA</h1>
+ <body class="pagina-galeria">
+    <header>
+        <div class="marca">
+        <h1>KAWANDA</h1>
         </div>
-        <div class="botonera">
+         <form class="buscador" action="/buscar" method="get" role="search">
+    <input type="search" name="q" placeholder="Buscar..."aria-label="Buscar en el sitio" required
+    >
+    <button type="submit">Nuestros productos</button>
+    </form>
+         <div class="botonera">
             <a href="index.html">Inicio</a>
             <a href="productos.html">Productos</a>
             <a href="galeria.html">Galería</a>
@@ -27,7 +32,9 @@
     </header>
 
     <main>
-            <section class="galeria">
+        <h2>Todo lo que buscas para tus mascotas en un solo lugar</h2>
+        <p>En Kawanda, nos apasiona brindar lo mejor para tus mascotas. Desde alimentos de calidad hasta accesorios y juguetes, nuestra galería te muestra la variedad de productos que tenemos para consentir a tus amigos peludos. Explora nuestras imágenes y descubre cómo podemos ayudarte a cuidar y mimar a tus mascotas.</p>
+        <section class="galeria">
             <figure class="galeria-item"><img src="assets/img/1.jpg" alt="Productos de KAWANDA"></figure>
             <figure class="galeria-item"><img src="assets/img/2.jpg" alt="Mascotas"></figure>
             <figure class="galeria-item"><img src="assets/img/3.jpg" alt="correas para perros"></figure>
@@ -40,4 +47,31 @@
             </section>
     </main>
 </body>
+
+<footer>
+    <!-- Redes sociales -->
+    <div class="footer-social">
+        <a href="https://wa.me/5491139900400" target="_blank">
+            <img src="assets/img/icons/whatsapp.svg" alt="WhatsApp">
+        </a>
+
+        <a href="https://www.instagram.com" target="_blank">
+            <img src="assets/img/icons/instagram.svg" alt="Instagram">
+        </a>
+
+        <a href="https://www.facebook.com" target="_blank">
+            <img src="assets/img/icons/facebook.svg" alt="Facebook">
+        </a>
+
+        <a href="https://www.tiktok.com" target="_blank">
+            <img src="assets/img/icons/tiktok.svg" alt="TikTok">
+        </a>
+    </div>
+
+    <!-- Derechos de autor -->
+    <div class="footer-derechos">
+        <p>&copy; 2027 Kawanda. Todos los derechos reservados.</p>
+    </div>
+</footer>
+ </body>
 </html>

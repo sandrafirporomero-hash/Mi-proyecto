@@ -1,0 +1,136 @@
+/*  Formulario centrado */
+#contacto {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.contacto {
+    width: 100%;
+    max-width: 500px;
+    padding: 25px 40px;
+    margin: 0 auto;
+    background-color: var(--color-fondo);
+    border: 1px solid #eaded8;
+    border-radius: 15px;
+    color: var(--azul-oscuro);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    box-sizing: border-box;
+}
+/* Estilo h2 y p */  
+h2 {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 32px;
+    text-align: center;
+    color: var(--rosa);
+}
+
+p {
+    margin-bottom: 25px;
+    text-align: justify;
+    color: #777;
+}
+
+/* Label */
+.label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--azul-oscuro);
+}
+
+/* Inputs, select y textarea */
+.contacto input,
+.contacto select,
+.contacto textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid var(--azul-oscuro);
+    border-radius: 9px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--azul-oscuro);
+}
+
+.contacto textarea {
+    resize: vertical;
+}
+
+/* Efecto de foco */
+.contacto input:focus,
+.contacto select:focus,
+.contacto textarea:focus {
+    outline: none;
+    border-color: var(--rosa);
+    box-shadow: 0 0 5px rgba(214,139,156,0.3);
+}
+
+/* =====================================
+   OPCIONES
+===================================== */
+
+.contacto .opciones label {
+    display: inline-block;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+.contacto .opciones input {
+    width: auto;
+}
+
+/* Estilo de botones */
+.contacto .botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.contacto button {
+    width: auto;
+    min-width: 110px;
+    padding: 10px 20px;
+    background-color: var(--rosa);
+    color: var(--azul-oscuro);
+    border: none;
+    border-radius: 15px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.contacto button:hover {
+    opacity: 0.85;
+    transform: scale(1.05);
+}
+
+/* Botón enviar */
+.contacto .enviar {
+    background-color: var(--rosa);
+}
+
+/* Botón limpiar */
+.contacto .limpiar {
+    background-color: var (--rosa);
+}
+
+/* Diseño responsivo */
+@media (max-width: 600px) {
+
+    .contacto {
+        padding: 25px;
+    }
+
+    #contacto h2 {
+        font-size: 26px;
+    }
+}

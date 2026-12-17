@@ -1,69 +1,104 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nuestros productos</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="styleproductos.css">
+    <title>Kawanda - Productos</title>
+    <link rel="stylesheet" href="./css/general.css">
+    <link rel="stylesheet" href="./css/Styleproductos.css">
+    <link rel="stylesheet" href="./assets/fonts/fuentes.css">
+  
 </head>
-<body>
+<body class="pagina-productos"></body>
     <header>
-         <div class="titulo">
-            <h1>KAWANDA</h1>
-        </div>
-         <div class="botonera">
+    <div class="marca">
+        <h1>KAWANDA</h1>
+    </div>
+        <form class="buscador" action="/buscar" method="get" role="search">
+            <input type="search" name="q" placeholder="Buscar..."
+                aria-label="Buscar en el sitio" required>
+            <button type="submit">Nuestros productos</button>
+        </form>
+
+        <div class="botonera">
             <a href="index.html">Inicio</a>
             <a href="productos.html">Productos</a>
             <a href="galeria.html">Galería</a>
             <a href="contacto.html">Contacto</a>
         </div>
     </header>
-    <h2>Nuestros productos</h2>
-    <br>
-    <p>En Kawanda sabemos que las mascotas son parte de la familia. Por eso, te ofrecemos una amplia variedad de productos para cuidar, alimentar y consentir a tus mejores amigos. Encontrá todo lo que necesitan para vivir felices y saludables.</p>
-    <br>
-     <section class="flex-container" >
-       <div class="flex-item">1</div>
-       <div class="flex-item">2</div>
-       <div class="flex-item">3</div>
-       <div class="flex-item">4</div>
-   </section>
 
-    <div class="tarjeta">
-        <span class="oferta">5% OFF</span>
-        <img src="assets/img/alimento.jpg"
-             alt="Alimento para mascotas">
-        <h3 class="titulo">ALIMENTO</h3>
-        <p>Dales el mejor cuidado con nuestro alimento de alta calidad.</p>
-        <p class="precio">$9.900</p>
-        <button class="boton-compra">Compra</button>
-    </div>
-    <div class="tarjeta">
-        <img src="assets/img/juguetes.jpg"
-             alt="Juguetes para mascotas">
-        <h3 class="titulo">JUGUETES</h3>
-        <p>Ellos se divierten con nuestros juguetes y se mantienen activos.</p>
-        <p class="precio">$12.900</p>
-        <button class="boton-compra">Compra</button>
-
-        <div class="tarjeta">
-        <img src="assets/img/transportadoras.jpg"
-             alt="Transportadora para mascotas">
-        <h3 class="titulo">TRANSPORTADORAS</h3>
-        <p>Transportá a tu mascota de manera segura y cómoda.</p>
-        <p class="precio">$20.900</p>
-        <button class="boton-compra">Compra</button>
+    <main>
+        <h2>Nuestros productos</h2>
+        <p class="descripcion-productos">En Kawanda sabemos que las mascotas son parte de la familia.
+            Por eso, te ofrecemos una amplia variedad de productos para
+            cuidar, alimentar y consentir a tus mejores amigos.
+            Encontrá todo lo que necesitan para vivir felices y saludables.</p>
+                
+    
+        <section class="flex-container">
+            <div class="tarjeta">
+                <span class="oferta">5% OFF</span>
+                <img src="assets/img/alimento.jpg" alt="Alimento para mascotas">
+                <h3 class="titulo-producto">ALIMENTO</h3>
+                <p>Dales el mejor cuidado con nuestro alimento de alta calidad.</p>
+                <p class="precio">$9.900</p>
+                <a class="boton-compra" href="https://listado.mercadolibre.com.ar/alimento-mascotas#D[A:alimento%20mascotas]" target="_blank" rel="noopener noreferrer">Compra</a>
+            </div>
 
             <div class="tarjeta">
-        <span class="oferta">10 % OFF</span>
-        <img src="assets/img/descanso.jpg"
-             alt="Camas para mascotas">
-        <h3 class="titulo">DESCANSOS</h3>
-        <p>Brindales el descanso que se merecen con nuestras camas y almohadones.</p>
-        <p class="precio">$18.900</p>
-        <button class="boton-compra">Compra</button>
+                <img src="assets/img/juguetes.jpg" alt="Juguetes para mascotas">
+                <h3 class="titulo-producto">JUGUETES</h3>
+                <p>Ellos se divierten con nuestros juguetes y se mantienen activos.</p>
+                <p class="precio">$12.900</p>
+                <a class="boton-compra" href="https://listado.mercadolibre.com.ar/juguetes-mascotas#D[A:juguetes%20mascotas]" target="_blank" rel="noopener noreferrer">Compra</a>
+            </div>
 
-    </div>
+            <div class="tarjeta">
+                <img src="assets/img/transportadoras.jpg" alt="Transportadora para mascotas">
+                <h3 class="titulo-producto">TRANSPORTADORAS</h3>
+                <p>Transportá a tu mascota de manera segura y cómoda.</p>
+                <p class="precio">$20.900</p>
+                <a class="boton-compra" href="https://listado.mercadolibre.com.ar/transportadora-gatos" target="_blank" rel="noopener noreferrer">Compra</a>
+            </div>
+
+            <div class="tarjeta">
+                <span class="oferta">10% OFF</span>
+                <img src="assets/img/descanso.jpg" alt="Camas para mascotas">
+                <h3 class="titulo-producto">DESCANSOS</h3>
+                <p>Brindales el descanso que se merecen con nuestras camas y almohadones.</p>
+                <p class="precio">$18.900</p>
+                <a class="boton-compra" href="https://listado.mercadolibre.com.ar/descanso-mascotas" target="_blank" rel="noopener noreferrer">Compra</a>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-social">
+            <a href="https://wa.me/5491139900400" target="_blank">
+                <img src="assets/img/icons/whatsapp.svg" alt="WhatsApp">
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="assets/img/icons/instagram.svg" alt="Instagram">
+            </a>
+
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="assets/img/icons/facebook.svg" alt="Facebook">
+            </a>
+
+            <a href="https://www.tiktok.com" target="_blank">
+                <img src="assets/img/icons/tiktok.svg" alt="TikTok">
+            </a>
+        </div>
+
+        <div class="footer-derechos">
+            <p>&copy; 2027 Kawanda. Todos los derechos reservados.</p>
+        </div>
+    </footer>
 </body>
 </html>

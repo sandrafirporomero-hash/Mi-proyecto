@@ -1,28 +1,88 @@
-* {
-    margin: 0;
-    padding: 0;
+
+/* =========================
+   PÁGINA PRODUCTOS
+   ========================= */
+
+.pagina-productos h2 {
+    text-align: center;
+    color: var(--rosa);
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.pagina-productos .descripcion-productos {
+    text-align: center;
+    color: var(--azul-oscuro);
+    margin: 5px 0;
+    line-height: 1.3;
+    padding: 0 1rem;
+}
+
+.pagina-productos .flex-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+    padding: 20px;
+}
+
+.pagina-productos .tarjeta {
+    position: relative;
+    width: 250px;
     box-sizing: border-box;
+    background-color: var(--blanco);
+    padding: 16px;
+    border: 1px solid #dfe4ea;
+    border-radius: 10px;
+    box-shadow: var(--sombra-tarjeta);
 }
 
-body {
-    font-family: "Segoe UI", Tahoma, sans-serif;
-    background-color: #75c9f0;
-    margin: 30px;
-    padding: 30px;
+.pagina-productos .tarjeta img {
+    width: 100%;
+    border-radius: 6px;
 }
 
-h1 {
-    margin-bottom: 0.5rem;
+.pagina-productos .titulo-producto {
+    font-size: 1.1rem;
+    margin-top: 12px;
 }
 
-.caja {
-    width: 300px;
-    height: 300px;
-    background-color: #ffffff;
-    padding: 40px;
-    border: 10px solid #17d4c5;
-    border-radius: 8px;
-    display: inline-block;
-    vertical-align: top;
-    margin: 1rem;
+.pagina-productos .precio {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #c0392b;
+    margin: 8px 0 14px;
+}
+
+.pagina-productos .oferta {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #e74c3c;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.pagina-productos .boton-compra {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    background-color: #2d6cdf;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.pagina-productos .boton-compra:hover {
+    transform: scale(1.05);
 }
