@@ -59,7 +59,7 @@
     position: absolute;
     top: 10px;
     right: 10px;
-    background-color: #e74c3c;
+    background-color: var(--rosa);
     color: white;
     padding: 4px 10px;
     border-radius: 4px;
