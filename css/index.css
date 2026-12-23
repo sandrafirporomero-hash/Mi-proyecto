@@ -4,8 +4,8 @@
 
     background-image:
         linear-gradient(oklch(76.002% 0.18606 330.209 / 0.75), rgba(40, 128, 150, 0.75)),
-        url('../../assets/img/principal.jpg');
-
+        url(../assets/img/principal.jpg);
+        
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
