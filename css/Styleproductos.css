@@ -46,9 +46,7 @@
 .pagina-productos .titulo-producto {
     font-size: 1.1rem;
     margin-top: 12px;
-    .pagina-productos .titulo-producto {
-    font-size: 1.1rem;
-    margin-top: 12px;
+    text-align: center;
 }
 
 .pagina-productos .precio {
